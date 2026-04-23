@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>YSHQ · Brand Kit · Index</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{--ink:#0A0A0E;--cream:#F4EEDD;--pink:#FF2D6B;--muted:#6B6B78;--line:#DDD6C0;--soft:#EFE8D4}
+  body{background:var(--cream);color:var(--ink);font-family:'Instrument Sans',system-ui,sans-serif;min-height:100vh;padding:60px 40px}
+  .wrap{max-width:1040px;margin:0 auto}
+
+  header{border-bottom:1px solid var(--line);padding-bottom:32px;margin-bottom:48px;display:flex;align-items:flex-end;gap:32px}
+  .stamp{width:120px;height:120px;flex-shrink:0}
+  h1{font-family:'Archivo Black',sans-serif;font-size:56px;line-height:.95;letter-spacing:-.03em}
+  h1 em{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:var(--pink)}
+  .lede{font-size:16px;color:var(--muted);margin-top:8px;max-width:460px;line-height:1.5}
+
+  .label{font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--muted);margin-bottom:20px}
+
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:28px;display:flex;flex-direction:column;gap:16px;transition:all .2s}
+  .card:hover{transform:translateY(-2px);box-shadow:0 12px 40px rgba(10,10,14,.08);border-color:var(--ink)}
+  .card h2{font-family:'Archivo Black',sans-serif;font-size:22px;letter-spacing:-.02em}
+  .card h2 em{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;color:var(--pink)}
+  .card p{font-size:14px;color:var(--muted);line-height:1.55}
+  .card ul{list-style:none;font-size:13px;color:var(--ink);padding-top:8px;border-top:1px solid var(--line)}
+  .card li{padding:5px 0;display:flex;justify-content:space-between;gap:12px}
+  .card li span:last-child{color:var(--muted);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+  .card a{color:var(--ink);text-decoration:none;font-weight:600;font-size:13px;margin-top:auto;padding-top:12px;display:inline-flex;align-items:center;gap:6px}
+  .card a:hover{color:var(--pink)}
+  .card.primary{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+  .card.primary p{color:rgba(244,238,221,.6)}
+  .card.primary ul{border-top-color:rgba(244,238,221,.15)}
+  .card.primary li span:last-child{color:rgba(244,238,221,.5)}
+  .card.primary a{color:var(--cream)}
+  .card.primary a:hover{color:var(--pink)}
+
+  section{margin-top:56px}
+  section h3{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:20px;font-weight:600}
+
+  .quickref{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:28px;margin-top:32px}
+  .qr-block h4{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:12px}
+  .swatch-row{display:flex;gap:8px;margin-bottom:10px}
+  .swatch{width:32px;height:32px;border-radius:4px;border:1px solid var(--line)}
+  .qr-block p{font-size:13px;line-height:1.5}
+  .qr-block b{font-weight:700}
+  .qr-block .ser{font-family:'Instrument Serif',serif;font-style:italic}
+  .qr-block .disp{font-family:'Archivo Black',sans-serif}
+
+  footer{margin-top:72px;padding-top:32px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <div class="stamp" id="stamp"></div>
+  <div>
+    <div class="label">Brand Kit · v1.0</div>
+    <h1>YOUR <em>social</em> HQ</h1>
+    <p class="lede">Everything you need to apply the brand. Four folders, organized by where you'll actually use them.</p>
+  </div>
+</header>
+
+<div class="label">Start here</div>
+<div class="grid">
+
+  <div class="card primary">
+    <h2>01 · Logos</h2>
+    <p>Raw SVG + PNG logo files in every variant and size.</p>
+    <ul>
+      <li><span>stamp · ink / cream / pink / outline</span><span>SVG</span></li>
+      <li><span>stamp PNGs</span><span>500/1k/2k</span></li>
+      <li><span>wordmark-stacked</span><span>SVG</span></li>
+      <li><span>favicon-512</span><span>PNG</span></li>
+    </ul>
+    <a href="01-logos/">Open folder →</a>
+  </div>
+
+  <div class="card">
+    <h2>02 · <em>Social</em></h2>
+    <p>Ready-to-upload PFPs, banners, and email signatures. Drop straight into the platform.</p>
+    <ul>
+      <li><span>Profile picture</span><span>1080×1080</span></li>
+      <li><span>LinkedIn company banner</span><span>1128×191</span></li>
+      <li><span>LinkedIn personal (Zach + Carson)</span><span>1584×396</span></li>
+      <li><span>X / Twitter header</span><span>1500×500</span></li>
+      <li><span>Email signatures</span><span>HTML</span></li>
+    </ul>
+    <a href="02-social/">Open folder →</a>
+  </div>
+
+  <div class="card">
+    <h2>03 · For Claude Code</h2>
+    <p>Hand this folder to Claude Code when redesigning the dashboard. Tokens + logos + brief.</p>
+    <ul>
+      <li><span>tokens.css</span><span>CSS vars</span></li>
+      <li><span>tokens.json</span><span>Tailwind</span></li>
+      <li><span>CLAUDE-CODE-BRIEF.md</span><span>Prompt</span></li>
+      <li><span>stamp + wordmark</span><span>SVG</span></li>
+    </ul>
+    <a href="03-for-claude-code/CLAUDE-CODE-BRIEF.md">Open brief →</a>
+  </div>
+
+  <div class="card">
+    <h2>04 · Brand <em>Doc</em></h2>
+    <p>Single self-contained HTML file of the full brand guidelines. Works offline. Share with partners, designers, printers.</p>
+    <ul>
+      <li><span>YSHQ-Brand-Guidelines.html</span><span>standalone</span></li>
+    </ul>
+    <a href="04-brand-doc/YSHQ-Brand-Guidelines.html">Open doc →</a>
+  </div>
+
+</div>
+
+<section>
+  <h3>Brand at a glance</h3>
+  <div class="quickref">
+    <div class="qr-block">
+      <h4>Palette</h4>
+      <div class="swatch-row">
+        <div class="swatch" style="background:#0A0A0E"></div>
+        <div class="swatch" style="background:#F4EEDD"></div>
+        <div class="swatch" style="background:#FF2D6B"></div>
+      </div>
+      <p><b>Ink</b> #0A0A0E<br><b>Cream</b> #F4EEDD<br><b>Pink</b> #FF2D6B <i style="color:var(--muted)">· accent only</i></p>
+    </div>
+    <div class="qr-block">
+      <h4>Type</h4>
+      <p><span class="disp">Archivo Black</span> · display<br><span class="ser">Instrument Serif</span> · italic accents<br>Instrument Sans · UI + body</p>
+    </div>
+    <div class="qr-block">
+      <h4>Voice</h4>
+      <p><span class="ser" style="color:var(--pink)">"Short-form video for brands that mean business."</span></p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div>Your Social HQ · Brand Kit v1.0</div>
+  <div>Built by Zach Katz &amp; Carson Fassett · San Diego</div>
+</footer>
+
+</div>
+
+<script>
+  fetch('01-logos/stamp-ink.svg').then(r=>r.text()).then(svg=>{
+    document.getElementById('stamp').innerHTML = svg;
+    const s = document.querySelector('#stamp svg');
+    if(s){s.setAttribute('width','100%');s.setAttribute('height','100%')}
+  });
+</script>
+</body>
+</html>

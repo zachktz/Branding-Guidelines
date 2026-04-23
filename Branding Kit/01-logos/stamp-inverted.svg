@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="500" height="500" role="img" aria-label="Your Social HQ">
+<defs>
+<path id="arcTop-inverted" d="M 72 250 A 178 178 0 0 1 428 250" fill="none"></path>
+<path id="arcBot-inverted" d="M 72 250 A 178 178 0 0 0 428 250" fill="none"></path>
+</defs>
+<circle cx="250" cy="250" r="230" fill="#F4EEDD"></circle>
+<circle cx="250" cy="250" r="205" fill="none" stroke="#0A0A0E" stroke-width="2" opacity=".9"></circle>
+
+<text font-family="Instrument Sans, Inter, system-ui, sans-serif" font-size="21" font-weight="600" fill="#0A0A0E" letter-spacing="7">
+<textPath href="#arcTop-inverted" startOffset="50%" text-anchor="middle">YOUR · SOCIAL · HQ</textPath>
+</text>
+<text font-family="Instrument Sans, Inter, system-ui, sans-serif" font-size="21" font-weight="600" fill="#0A0A0E" letter-spacing="7">
+<textPath href="#arcBot-inverted" startOffset="50%" text-anchor="middle">SHORT-FORM · VIDEO</textPath>
+</text>
+<g fill="#FF2D6B">
+<path d="M 59.40 238.00 L 56.58 246.12 L 47.99 246.29 L 54.83 251.48 L 52.35 259.71 L 59.40 254.80 L 66.45 259.71 L 63.97 251.48 L 70.81 246.29 L 62.22 246.12 Z"></path>
+<path d="M 440.60 238.00 L 437.78 246.12 L 429.19 246.29 L 436.03 251.48 L 433.55 259.71 L 440.60 254.80 L 447.65 259.71 L 445.17 251.48 L 452.01 246.29 L 443.42 246.12 Z"></path>
+</g>
+<text x="250" y="312" text-anchor="middle" font-family="Instrument Serif, &#39;Times New Roman&#39;, serif" font-style="italic" font-weight="400" font-size="190" fill="#0A0A0E" letter-spacing="-6">HQ</text>
+</svg>

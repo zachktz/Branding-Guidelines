@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="64" height="64" role="img" aria-label="Your Social HQ">
+<defs>
+<path id="arcTop-mini-pink" d="M 72 250 A 178 178 0 0 1 428 250" fill="none"></path>
+<path id="arcBot-mini-pink" d="M 72 250 A 178 178 0 0 0 428 250" fill="none"></path>
+</defs>
+<circle cx="250" cy="250" r="230" fill="#FF2D6B"></circle>
+
+
+
+<text x="250" y="312" text-anchor="middle" font-family="Instrument Serif, &#39;Times New Roman&#39;, serif" font-style="italic" font-weight="400" font-size="190" fill="#F4EEDD" letter-spacing="-6">HQ</text>
+</svg>

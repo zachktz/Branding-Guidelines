@@ -1,0 +1,118 @@
+/* =========================================================
+   Your Social HQ — Design Tokens
+   Use these CSS custom properties everywhere.
+   Drop this file in your app and reference via var(--token-name).
+   ========================================================= */
+
+:root {
+  /* ---------- COLOR ---------- */
+  --yshq-ink:        #0A0A0E;   /* near-black, primary dark */
+  --yshq-ink-soft:   #1A1A22;   /* ink at 90% — cards, elevated surfaces */
+  --yshq-ink-muted:  #6B6B78;   /* secondary text on cream */
+
+  --yshq-cream:      #F4EEDD;   /* primary light / paper */
+  --yshq-cream-soft: #EFE8D4;   /* subtle backgrounds, hover states on cream */
+  --yshq-line:       #DDD6C0;   /* hairline rules on cream */
+
+  --yshq-pink:       #FF2D6B;   /* PRIMARY ACCENT — use sparingly, only for stars, key CTAs, highlights */
+  --yshq-pink-soft:  #FF6899;   /* hover state for pink CTAs */
+
+  /* ---------- TYPOGRAPHY ---------- */
+  --yshq-font-display: 'Archivo Black', 'Impact', system-ui, sans-serif;
+  --yshq-font-serif:   'Instrument Serif', 'Times New Roman', serif;
+  --yshq-font-sans:    'Instrument Sans', 'Inter', system-ui, sans-serif;
+
+  /* Type scale */
+  --yshq-text-xs:   12px;
+  --yshq-text-sm:   14px;
+  --yshq-text-base: 16px;
+  --yshq-text-lg:   20px;
+  --yshq-text-xl:   28px;
+  --yshq-text-2xl:  40px;
+  --yshq-text-3xl:  64px;
+  --yshq-text-4xl:  96px;
+
+  /* Line-heights */
+  --yshq-leading-tight:  1.05;
+  --yshq-leading-snug:   1.25;
+  --yshq-leading-normal: 1.5;
+
+  /* Letter-spacing */
+  --yshq-tracking-tight:  -0.02em;
+  --yshq-tracking-normal: 0;
+  --yshq-tracking-wide:   0.08em;
+  --yshq-tracking-wider:  0.18em;   /* labels & small-caps */
+
+  /* ---------- SPACING ---------- */
+  --yshq-space-1: 4px;
+  --yshq-space-2: 8px;
+  --yshq-space-3: 12px;
+  --yshq-space-4: 16px;
+  --yshq-space-5: 24px;
+  --yshq-space-6: 32px;
+  --yshq-space-7: 48px;
+  --yshq-space-8: 64px;
+  --yshq-space-9: 96px;
+
+  /* ---------- RADIUS ---------- */
+  --yshq-radius-sm:   4px;
+  --yshq-radius-md:   8px;
+  --yshq-radius-lg:   16px;
+  --yshq-radius-full: 9999px;
+
+  /* ---------- SHADOWS ---------- */
+  --yshq-shadow-sm: 0 1px 2px rgba(10,10,14,.06);
+  --yshq-shadow-md: 0 6px 20px rgba(10,10,14,.08);
+  --yshq-shadow-lg: 0 20px 60px rgba(10,10,14,.12);
+
+  /* ---------- MOTION ---------- */
+  --yshq-ease:     cubic-bezier(.2,.8,.2,1);
+  --yshq-duration: 220ms;
+}
+
+/* =========================================================
+   Base type treatment — use these classes or reference as needed
+   ========================================================= */
+
+.yshq-display {
+  font-family: var(--yshq-font-display);
+  font-weight: 900;
+  letter-spacing: var(--yshq-tracking-tight);
+  line-height: var(--yshq-leading-tight);
+  text-transform: none;
+}
+
+.yshq-serif-italic {
+  font-family: var(--yshq-font-serif);
+  font-style: italic;
+  font-weight: 400;
+}
+
+.yshq-label {
+  font-family: var(--yshq-font-sans);
+  font-weight: 600;
+  font-size: var(--yshq-text-xs);
+  letter-spacing: var(--yshq-tracking-wider);
+  text-transform: uppercase;
+}
+
+.yshq-body {
+  font-family: var(--yshq-font-sans);
+  font-weight: 400;
+  font-size: var(--yshq-text-base);
+  line-height: var(--yshq-leading-normal);
+}
+
+/* =========================================================
+   Surfaces — the two core "papers" of the brand
+   ========================================================= */
+
+.yshq-surface-ink {
+  background: var(--yshq-ink);
+  color: var(--yshq-cream);
+}
+
+.yshq-surface-cream {
+  background: var(--yshq-cream);
+  color: var(--yshq-ink);
+}
